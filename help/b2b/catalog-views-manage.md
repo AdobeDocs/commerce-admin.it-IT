@@ -3,6 +3,7 @@ title: Gestisci configurazione vista catalogo
 description: Scopri come rivedere le viste di catalogo Adobe Commerce Optimizer create per i cataloghi condivisi B2B e assegnare le chiavi di accesso con restrizioni che li proteggono.
 feature: B2B, Companies, Catalog Management
 last-update: 2026-11-11
+badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/it/docs/commerce/user-guides/product-solutions" tooltip="Applicabile solo ai progetti Adobe Commerce on Cloud (infrastruttura PaaS gestita da Adobe) e ai progetti on-premise."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -33,16 +34,16 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: eb34ebcf7dbe70738bad8105abfc4c48d9c9a143
+source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
 workflow-type: tm+mt
-source-wordcount: '412'
+source-wordcount: '443'
 ht-degree: 0%
 ---
 # Gestire la configurazione della vista catalogo
 
 >[!NOTE]
 >
->Questo argomento descrive l’implementazione della vista a catalogo per le distribuzioni Commerce utilizzando il connettore Adobe Commerce Optimizer per B2B. Se si utilizza Adobe Commerce as a Cloud Service con Merchandising Services e il modello dati del catalogo componibile (CCDM), vedere la sezione relativa alla configurazione di [Viste catalogo](../optimizer/setup/catalog-view.md) nella _Guida a Merchandising Services con CCDM_.
+>Questo argomento descrive l’implementazione della vista a catalogo per le distribuzioni Commerce utilizzando il connettore Adobe Commerce Optimizer per B2B. Se si utilizza Adobe Commerce as a Cloud Service con Merchandising Services e il modello dati del catalogo componibile (CCDM), vedere [Gestire le visualizzazioni del catalogo per i cataloghi condivisi B2B](../optimizer/setup/catalog-view.md#b2b-catalog-views) nella _Guida di Merchandising Services con CCDM_.
 
 Con l&#39;estensione [!DNL Adobe Commerce Optimizer Connector for B2B] installata, nella pagina Visualizzazioni catalogo sono elencate le [!DNL Adobe Commerce Optimizer] [proiezioni della visualizzazione catalogo](https://experienceleague-review.adobe.com/en/docs/commerce/aco-optimizer-connector/b2b-shared-catalog-projection){target="_blank"} create per il catalogo condiviso personalizzato.  Una _proiezione_ è la visualizzazione catalogo creata quando il connettore sincronizza i dati del catalogo condiviso con [!DNL Adobe Commerce Optimizer]. Il connettore crea una proiezione separata per ogni visualizzazione store nel catalogo condiviso, in modo che un catalogo condiviso possa avere più visualizzazioni catalogo. Nelle esperienze storefront, queste visualizzazioni catalogo sono accessibili solo alle aziende assegnate al catalogo condiviso associato.
 
