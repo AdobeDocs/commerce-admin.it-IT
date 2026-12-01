@@ -3,8 +3,7 @@ user-guide-title: Guida all’individuazione dei prodotti AI
 user-guide-description: Scopri come l’arricchimento del catalogo e l’arricchimento della PDP migliorano l’individuazione dei prodotti basata sull’intelligenza artificiale tramite la copia incentrata sull’acquirente e la strutturazione dei dati dei prodotti.
 breadcrumb-title: Rilevamento di prodotti AI
 role: Admin, User, Leader
-hide: true
-source-git-commit: cca999f7d8ca57f1c391f4abc7b332cf27418292
+source-git-commit: d7f76f5d76e234a94fa356b7d3488e29040bd12f
 workflow-type: tm+mt
 source-wordcount: '57'
 ht-degree: 5%
