@@ -2,9 +2,9 @@
 title: Note sulla versione di AI Product Discovery
 description: Consulta le note sulla versione di AI Product Discovery per le funzioni di arricchimento di cataloghi e PDP, le correzioni, le indicazioni per l’aggiornamento, le versioni di Commerce supportate e i problemi noti.
 feature: Release Notes
-source-git-commit: ed404fb8515374a33116ccc811c96548fb14dd35
+source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
 workflow-type: tm+mt
-source-wordcount: '734'
+source-wordcount: '763'
 ht-degree: 0%
 ---
 # Note sulla versione di AI Product Discovery
@@ -17,11 +17,19 @@ Queste note sulla versione descrivono gli aggiornamenti all’arricchimento del 
 
 ## Versione 2.1.3 {#release-2-1-3}
 
-*30 novembre 2026*
+*26 novembre 2026*
 
 [!BADGE Supportato]{type=Informative tooltip="Supportato"} [!DNL Adobe Commerce] 2.4.9, 2.4.8 e 2.4.7 su PHP da 8.3 a 8.5. [!DNL Adobe Commerce as a Cloud Service]
 
 La versione 2.1.3 combina l&#39;arricchimento della pagina dei dettagli del prodotto con l&#39;arricchimento del catalogo in una nuova voce del menu Admin denominata **AI Product Discovery**. Inoltre, il supporto si estende a [!DNL Adobe Commerce as a Cloud Service].
+
+### Nuove funzioni {#new-features-2-1-3}
+
+![Nuovo](../assets/new.svg) **L&#39;arricchimento della pagina dei dettagli del prodotto è generalmente disponibile**.
+
+### Correzioni e miglioramenti {#fixes-2-1-3}
+
+![È stato risolto il problema](../assets/fix.svg) **[!DNL Adobe Brand Visibility]relativo alla denominazione**. Nella pagina di modifica del prodotto, la casella di controllo di un attributo arricchito ora indica **[!UICONTROL Override Adobe Brand Visibility provided]**.
 
 ## Versione 2.1.2 {#release-2-1-2}
 
