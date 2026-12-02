@@ -2,7 +2,7 @@
 title: Gestisci configurazione vista catalogo
 description: Scopri come rivedere le viste di catalogo Adobe Commerce Optimizer create per i cataloghi condivisi B2B e assegnare le chiavi di accesso con restrizioni che li proteggono.
 feature: B2B, Companies, Catalog Management
-last-update: 2026-11-11
+last-update: 2026-12-01
 badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/it/docs/commerce/user-guides/product-solutions" tooltip="Applicabile solo ai progetti Adobe Commerce on Cloud (infrastruttura PaaS gestita da Adobe) e ai progetti on-premise."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -34,7 +34,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27ba9a011998695727d341a7a85faba8218c49b6
+source-git-commit: 730d8ced2b31e7fee8865f93911a37a990b4a425
 workflow-type: tm+mt
 source-wordcount: '443'
 ht-degree: 0%
