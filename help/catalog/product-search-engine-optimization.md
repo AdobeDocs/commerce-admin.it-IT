@@ -34,22 +34,18 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '531'
+source-wordcount: '504'
 ht-degree: 0%
 ---
 # Impostazioni prodotto - [!UICONTROL Search Engine Optimization]
 
 _L&#39;ottimizzazione per i motori di ricerca_ (SEO) consiste nel perfezionare il contenuto e la presentazione di un sito per migliorare il modo in cui le pagine vengono indicizzate dai motori di ricerca.
 
-Le impostazioni _[!UICONTROL Search Engine Optimization]_&#x200B;per un prodotto specificano i campi [Chiave URL](catalog-urls.md) e [Metadati](../merchandising-promotions/meta-data.md) utilizzati dai motori di ricerca per indicizzare il prodotto. Anche se alcuni motori di ricerca ignorano le parole chiave meta, altri motori di ricerca continuano a utilizzarle. La [best practice SEO](../merchandising-promotions/seo-overview.md) corrente consiste nell&#39;incorporare parole chiave di valore elevato sia nel titolo meta che nella descrizione meta.
+Le impostazioni _[!UICONTROL Search Engine Optimization]_per un prodotto specificano i campi [Chiave URL](catalog-urls.md) e [Metadati](../merchandising-promotions/meta-data.md) utilizzati dai motori di ricerca per indicizzare il prodotto. Anche se alcuni motori di ricerca ignorano le parole chiave meta, altri motori di ricerca continuano a utilizzarle. La [best practice SEO](../merchandising-promotions/seo-overview.md) corrente consiste nell&#39;incorporare parole chiave di valore elevato sia nel titolo meta che nella descrizione meta.
 
 Il valore predefinito per ogni campo di metadati può essere generato automaticamente in base ai valori specificati nella configurazione. Ogni campo contiene un segnaposto sostituito da un valore effettivo. Per ulteriori informazioni, vedere [Generazione automatica campi prodotto](../configuration-reference/catalog/catalog.md#uicontrol-product-fields-auto-generation).
-
->[!NOTE]
->
->L’arricchimento del catalogo consente di migliorare i nomi e le descrizioni dei prodotti per l’individuazione basata su LLM e IA. Non sostituisce i campi meta SEO (Search Engine Optimization). Per ulteriori informazioni, vedere [Arricchimento del catalogo](catalog-enrichment.md).
 
 ## Completare i campi SEO (Search Engine Optimization)
 

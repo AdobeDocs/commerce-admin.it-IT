@@ -29,18 +29,14 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '325'
+source-wordcount: '302'
 ht-degree: 0%
 ---
 # Impostazioni prodotto - [!UICONTROL Content]
 
-La sezione _[!UICONTROL Content]_&#x200B;viene utilizzata per immettere e modificare la descrizione principale del prodotto visualizzata nella pagina del prodotto. La breve descrizione può essere utilizzata nella maggior parte dei feed RSS e potrebbe essere visualizzata anche negli elenchi catalogo, a seconda del [tema](../content-design/themes.md).
-
->[!NOTE]
->
->L’arricchimento del catalogo può applicare gli aggiornamenti suggeriti dall’intelligenza artificiale al nome e alla descrizione lunga del prodotto in questa sezione. Per ulteriori informazioni, vedere [Arricchimento del catalogo](catalog-enrichment.md).
+La sezione _[!UICONTROL Content]_viene utilizzata per immettere e modificare la descrizione principale del prodotto visualizzata nella pagina del prodotto. La breve descrizione può essere utilizzata nella maggior parte dei feed RSS e potrebbe essere visualizzata anche negli elenchi catalogo, a seconda del [tema](../content-design/themes.md).
 
 ## Aggiungi la descrizione del prodotto in [!DNL Page Builder]
 
@@ -58,7 +54,7 @@ La sezione _[!UICONTROL Content]_&#x200B;viene utilizzata per immettere e modifi
 
 ## Anteprima [!DNL Page Builder]
 
-Quando espandi la sezione _[!UICONTROL Content]_&#x200B;per un prodotto esistente in cui è presente contenuto creato con [!DNL Page Builder], viene visualizzata un&#39;anteprima del contenuto di **[!UICONTROL Description]**&#x200B;come apparirebbe nella pagina del prodotto. Aprire l&#39;area di lavoro [!DNL Page Builder], in cui è possibile apportare gli aggiornamenti necessari, facendo clic su **[!UICONTROL Edit with Page Builder]**.
+Quando espandi la sezione _[!UICONTROL Content]_per un prodotto esistente in cui è presente contenuto creato con [!DNL Page Builder], viene visualizzata un&#39;anteprima del contenuto di **[!UICONTROL Description]**come apparirebbe nella pagina del prodotto. Aprire l&#39;area di lavoro [!DNL Page Builder], in cui è possibile apportare gli aggiornamenti necessari, facendo clic su **[!UICONTROL Edit with Page Builder]**.
 
 ![Anteprima descrizione](../page-builder/assets/pb-product-category-content-preview.png){width="600" zoomable="yes"}
 
