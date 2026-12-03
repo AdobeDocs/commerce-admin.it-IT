@@ -42,9 +42,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: ae2baff593e99593826d93101aba6a7f7e5d36bb
+source-git-commit: f93a1277fb568674c4df853bf30758896d0100c8
 workflow-type: tm+mt
-source-wordcount: '2658'
+source-wordcount: '2660'
 ht-degree: 1%
 ---
 # Preparazione HIPAA su Adobe Commerce
@@ -352,4 +352,4 @@ Le seguenti funzioni sono disattivate per impostazione predefinita nel modulo HI
 
 - **[Impostazione avanzata del servizio Reporting](../../getting-started/business-intelligence.md)**. Questa impostazione di configurazione è disabilitata per impedire l&#39;utilizzo di PHI per l&#39;analisi e il reporting.
 
-- **[Arricchimento del catalogo](../../catalog/catalog-enrichment.md)** - Questa funzionalità è disabilitata perché si basa su servizi di IA non conformi HIPAA ([!DNL Commerce Catalog Agent] e [!DNL Adobe LLM Optimizer]) che analizzano i segnali della vetrina e del catalogo al di fuori del limite compatibile con HIPAA. L’abilitazione di questa funzione potrebbe esporre PHI a sistemi che non sono coperti dai servizi conformi HIPAA di Adobe.
+- **[Arricchimento di cataloghi e PDP](../../ai-product-discovery/guide-overview.md)**. Questa funzionalità è disabilitata perché si basa su servizi di IA non conformi HIPAA ([!DNL Commerce Catalog Agent] e [!DNL Adobe Brand Visibility]) che analizzano i segnali di vetrina e catalogano al di fuori del limite compatibile con HIPAA. L’abilitazione di questa funzione potrebbe esporre PHI a sistemi che non sono coperti dai servizi conformi HIPAA di Adobe.
