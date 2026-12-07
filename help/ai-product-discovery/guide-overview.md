@@ -21,7 +21,7 @@ L&#39;individuazione dei prodotti è il modo in cui i consumatori trovano e valu
 
 Guarda il video seguente per scoprire perché è importante l’individuazione dei prodotti e come utilizzare Adobe Commerce per migliorare il modo in cui gli agenti di intelligenza artificiale accedono, comprendono e abbinano i prodotti agli intenti dell’acquirente.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492287)
+>[!VIDEO](https://video.tv.adobe.com/v/3492329?captions=ita)
 
 Gli acquirenti spesso descrivono un bisogno, un uso o una preferenza, anziché cercare un nome di prodotto o un attributo tecnico esatto. Per far corrispondere tali richieste con i prodotti pertinenti, gli agenti di IA necessitano di informazioni sui prodotti strutturate e significative per gli acquirenti.
 
