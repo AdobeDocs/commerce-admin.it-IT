@@ -2,9 +2,9 @@
 title: Note sulla versione di AI Product Discovery
 description: Consulta le note sulla versione di AI Product Discovery per le funzioni di arricchimento di cataloghi e PDP, le correzioni, le indicazioni per l’aggiornamento, le versioni di Commerce supportate e i problemi noti.
 feature: Release Notes
-source-git-commit: 0d281690677982d818b19b7402da6e0857eb0a5c
+source-git-commit: 35b6eb0dd9e986bb61c5399873d7e0582f177b67
 workflow-type: tm+mt
-source-wordcount: '763'
+source-wordcount: '890'
 ht-degree: 0%
 ---
 # Note sulla versione di AI Product Discovery
@@ -14,6 +14,22 @@ Queste note sulla versione descrivono gli aggiornamenti all’arricchimento del 
 ![Nuove](../assets/new.svg) nuove funzionalità
 ![Problema risolto](../assets/fix.svg) correzioni e miglioramenti
 ![Problema noto](../assets/bug.svg) Problemi noti
+
+## Versione 2.1.4 {#release-2-1-4}
+
+*8 dicembre 2026*
+
+[!BADGE Supportato]{type=Informative tooltip="Supportato"} [!DNL Adobe Commerce] 2.4.9, 2.4.8 e 2.4.7 su PHP da 8.3 a 8.5.
+
+La versione 2.1.4 risolve il problema dell’accesso con un Adobe ID quando l’amministratore viene gestito da un host o da una porta diversi rispetto all’URL della base archivio.
+
+### Correzioni e miglioramenti {#fixes-2-1-4}
+
+![È stato risolto il problema ](../assets/fix.svg)**Accesso di Adobe ID a un URL amministratore personalizzato**. Ora puoi accedere con il tuo Adobe ID quando l&#39;URL amministratore utilizza un host o una porta diversa rispetto all&#39;URL di base dell&#39;archivio. In precedenza, l&#39;accesso non è riuscito con l&#39;errore `This page must be opened by the catalog-enrichment component.` Non sono necessarie modifiche alla configurazione.
+
+>[!IMPORTANT]
+>
+>Se il tema sostituisce il modello `app.phtml` dell&#39;estensione di arricchimento del catalogo, aggiornare il tema per passare la richiesta a `CommerceServicesConfig::getCommerceBaseUrl()`, come nel caso del modello di estensione. Senza questa modifica, la pagina di arricchimento del catalogo non viene caricata dopo l’aggiornamento.
 
 ## Versione 2.1.3 {#release-2-1-3}
 
