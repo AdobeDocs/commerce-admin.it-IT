@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: fe1b5eaa3b540d86c6657616eaa7d16accb9116e
 workflow-type: tm+mt
-source-wordcount: '2339'
+source-wordcount: '2736'
 ht-degree: 0%
 ---
 # Codici coupon
@@ -107,7 +107,7 @@ La lunghezza e il formato dei codici coupon generati automaticamente sono contro
 
 >[!NOTE]
 >
->[!BADGE Solo PaaS]{type=Informative url="https://experienceleague.adobe.com/it/docs/commerce/user-guides/product-solutions" tooltip="Applicabile solo ai progetti Adobe Commerce on Cloud (infrastruttura PaaS gestita da Adobe) e ai progetti on-premise."} Prima di creare coupon, utilizzare il comando `bin/magento cron:run` per verificare che cron sia in esecuzione. Per ulteriori informazioni, vedere [Esegui cron dalla riga di comando](https://experienceleague.adobe.com/it/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line) nella _Guida alla configurazione_.
+>[!BADGE Solo PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applicabile solo ai progetti Adobe Commerce on Cloud (infrastruttura PaaS gestita da Adobe) e ai progetti on-premise."} Prima di creare coupon, utilizzare il comando `bin/magento cron:run` per verificare che cron sia in esecuzione. Per ulteriori informazioni, vedere [Esegui cron dalla riga di comando](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#run-cron-from-the-command-line) nella _Guida alla configurazione_.
 
 ### Metodo 1: creazione di un coupon specifico
 
@@ -213,21 +213,27 @@ La generazione di buoni sconto è un’operazione asincrona, che viene eseguita 
 
 È possibile esportare i codici coupon in un file CSV o Excel XML selezionando il formato di file e facendo clic su **[!UICONTROL Export]**.
 
-Per eliminare i codici coupon, selezionare uno o più codici dall&#39;elenco. Selezionare `Delete` dal selettore **[!UICONTROL Actions]**, quindi fare clic su **[!UICONTROL Submit]**.
+Per eliminare i codici coupon, selezionare uno o più codici dall&#39;elenco. Select `Delete` dal selettore **[!UICONTROL Actions]** e quindi fare clic su **[!UICONTROL Submit]**.
 
 ### Metodo 3: Codici coupon personalizzati
 
-[!BADGE Solo SaaS]{type=Positive url="https://experienceleague.adobe.com/it/docs/commerce/user-guides/product-solutions" tooltip="Applicabile solo ai progetti Adobe Commerce as a Cloud Service e Adobe Commerce Optimizer (infrastruttura SaaS gestita da Adobe)."}
+[!BADGE Solo SaaS]{type=Positive url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Applicabile solo ai progetti Adobe Commerce as a Cloud Service e Adobe Commerce Optimizer (infrastruttura SaaS gestita da Adobe)."}
 
 Dopo aver creato una [regola prezzo carrello](price-rules-cart.md), puoi aggiungere manualmente codici coupon personalizzati alla regola.
 
-1. Nella barra laterale _Amministratore_, vai a **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;e seleziona la regola a cui desideri aggiungere codici coupon personalizzati.
+1. Nella barra laterale _Amministratore_, vai a **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**e seleziona la regola a cui desideri aggiungere codici coupon personalizzati.
 
-1. Espandere la sezione **[!UICONTROL Manage Coupon Codes]** e fare clic su **[!UICONTROL Add Coupon Code]**.
+1. Espandere la sezione **[!UICONTROL Manage Coupon Codes]** e fare clic su **[!UICONTROL Add Custom Coupon]**.
+
+   La griglia include una colonna **[!UICONTROL Expiration]** che mostra la data di scadenza di ogni coupon nel fuso orario dell&#39;archivio. È possibile filtrare e ordinare la griglia in base a questa colonna.
 
    ![codici coupon personalizzati](./assets/custom-coupon-codes.png){width="600" zoomable="yes"}
 
-1. Nella finestra di dialogo **[!UICONTROL Add Custom Coupon]** immettere il codice coupon che si desidera utilizzare per la regola del prezzo del carrello e fare clic su **[!UICONTROL Save]**.
+1. Nella finestra di dialogo **[!UICONTROL Add Custom Coupon]**, immettere il codice coupon da utilizzare per la regola del prezzo del carrello.
+
+1. (Facoltativo) Se **[!UICONTROL Use individual coupon expiration dates]** è abilitato per la regola, utilizzare _Calendario_ (![Icona Calendario](../assets/icon-calendar.png)) per scegliere un **[!UICONTROL Expiration Date]** per il coupon. La data e l&#39;ora si trovano nel fuso orario del negozio. Lascia vuoto il campo per un coupon senza la propria data di scadenza.
+
+1. Fare clic su **[!UICONTROL Save]**.
 
    ![aggiungi codici coupon](./assets/add-custom-coupon.png){width="600" zoomable="yes"}
 
@@ -235,7 +241,7 @@ Dopo aver creato una [regola prezzo carrello](price-rules-cart.md), puoi aggiung
 
 Per eliminare i codici coupon personalizzati, selezionare i codici da eliminare nella griglia, quindi selezionare **[!UICONTROL Delete]** dal selettore **[!UICONTROL Actions]**.
 
-Per modificare i codici coupon personalizzati o visualizzare i dettagli di utilizzo, fare clic su **[!UICONTROL Edit]** nella colonna **[!UICONTROL Actions]**.
+Per modificare i codici coupon personalizzati, modificarne le date di scadenza o visualizzare i dettagli di utilizzo, fare clic su **[!UICONTROL Edit]** nella colonna **[!UICONTROL Actions]**.
 
 <InlineAlert variant="info" slots="text"/>
 
@@ -243,11 +249,28 @@ Impossibile modificare o eliminare il codice del coupon principale che appartien
 
 ![modifica codici coupon](./assets/edit-coupon-code.png){width="600" zoomable="yes"}
 
+Quando si esportano codici coupon, il file include una colonna `Expiration (UTC)` con la data di scadenza di ciascun coupon in UTC.
+
+#### Date di scadenza coupon
+
+Per impostazione predefinita, tutti i codici coupon di una regola prezzo carrello scadono alla data **[!UICONTROL To]** della regola. Per terminare singoli codici coupon personalizzati in momenti diversi (ad esempio, un codice per una campagna e-mail che termina prima di un codice per i social media), attiva **[!UICONTROL Use individual coupon expiration dates]** nelle [impostazioni regola](price-rules-cart-create.md#step-1-add-a-rule). Questa opzione è disponibile per le regole con **[!UICONTROL Coupon]** impostato su `Specific Coupon` e **[!UICONTROL Use Auto Generation]** disattivato.
+
+![Usa date di scadenza coupon individuali](./assets/price-rule-cart-coupon-settings-ee.png){width="600" zoomable="yes"}
+
+Quando l&#39;opzione è attivata:
+
+- Ogni codice coupon personalizzato smette di funzionare alla propria data di scadenza o alla data **[!UICONTROL To]** della regola, a seconda di quale dei due eventi si verifica per primo. Una data di scadenza successiva alla data **[!UICONTROL To]** della regola non ha alcun effetto.
+- Un codice coupon senza data di scadenza segue le date **[!UICONTROL From]** e **[!UICONTROL To]** della regola.
+- Le date di scadenza nel passato non possono essere salvate.
+- Il codice della cedola principale della regola non ha una propria data di scadenza.
+
+Quando l’opzione è disabilitata, le date di scadenza dei coupon vengono memorizzate ma non applicate e tutti i codici coupon seguono le date della regola.
+
 #### Codici coupon personalizzati per importazione in blocco
 
-Se disponi di un elenco di codici coupon predefiniti, puoi allegarli alla regola del prezzo del carrello da un file CSV invece di aggiungere ogni codice singolarmente. Il file CSV deve essere costituito da una singola colonna con i codici coupon.
+Se disponi di un elenco di codici coupon predefiniti, puoi allegarli alla regola del prezzo del carrello da un file CSV invece di aggiungere ogni codice singolarmente. Il file CSV può essere costituito da una singola colonna con i codici coupon o includere una data di scadenza facoltativa per ciascun codice.
 
-1. Nella barra laterale _Amministratore_, vai a **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;e seleziona la regola in cui desideri importare i codici coupon personalizzati.
+1. Nella barra laterale _Amministratore_, vai a **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**e seleziona la regola in cui desideri importare i codici coupon personalizzati.
 
 1. Espandere la sezione **[!UICONTROL Manage Coupon Codes]** e fare clic su **[!UICONTROL Import]**.
 
@@ -268,6 +291,30 @@ Se disponi di un elenco di codici coupon predefiniti, puoi allegarli alla regola
 
    {style="table-layout:auto"}
 
+   Per impostare le date di scadenza, aggiungere una riga di intestazione con una colonna `code` e una colonna `expiration_date`. Un file con più colonne deve includere una riga di intestazione. Le altre colonne vengono ignorate.
+
+   | Colonna | Descrizione |
+   |--------|-------------|
+   | `code` | Obbligatorio. Il codice del coupon. |
+   | `expiration_date` | Facoltativo. Data di scadenza in UTC, nel formato `YYYY-MM-DD` o `YYYY-MM-DD HH:MM:SS`. Una data senza un orario scade alla fine di quel giorno (`23:59:59` UTC). Lascia vuoto il valore per un coupon senza la propria data di scadenza. |
+
+   {style="table-layout:auto"}
+
+   Esempio:
+
+   ```csv
+   code,expiration_date
+   NEWSLETTER10,2027-04-15
+   INFLUENCER10,2027-04-30 18:00:00
+   VIP10,
+   ```
+
+   >[!NOTE]
+   >
+   >Le date di scadenza vengono applicate solo quando **[!UICONTROL Use individual coupon expiration dates]** è abilitato per la regola. Quando l’opzione è disabilitata, le date vengono importate ma non applicate e il risultato dell’importazione visualizza un avviso.
+   >
+   >Le righe con una data nel passato non vengono importate e vengono segnalate come non valide. Non vengono importate neanche le righe con un formato di data non valido. I codici già esistenti vengono ignorati e le relative date di scadenza non vengono aggiornate.
+
    Dopo aver selezionato il file, la finestra di dialogo visualizza un **[!UICONTROL Preview]** che mostra il numero di codici pronti per l&#39;importazione e un esempio dei primi codici dal file.
 
    ![Finestra di dialogo Importa coupon](./assets/import-custom-coupons.png){width="600" zoomable="yes"}
@@ -276,7 +323,7 @@ Se disponi di un elenco di codici coupon predefiniti, puoi allegarli alla regola
 
    ![Risultato importazione coupon](./assets/import-coupons-result.png){width="600" zoomable="yes"}
 
-Per monitorare l&#39;avanzamento e i risultati dettagliati dell&#39;importazione, fare clic su **[!UICONTROL View progress in Bulk Actions Log]** o passare a **[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**. Ogni importazione viene visualizzata come una singola voce in **[!UICONTROL Bulk Actions]**&#x200B;e selezionare una voce.
+Per monitorare l&#39;avanzamento e i risultati dettagliati dell&#39;importazione, fare clic su **[!UICONTROL View progress in Bulk Actions Log]** o passare a **[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**. Ogni importazione viene visualizzata come una singola voce in **[!UICONTROL Bulk Actions]**e selezionare una voce.
 
 ## Rapporto Coupon
 
