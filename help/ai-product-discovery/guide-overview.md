@@ -2,9 +2,9 @@
 title: Rilevamento di prodotti AI
 description: Scopri in che modo l'arricchimento del catalogo [!DNL Adobe Commerce] e l'arricchimento PDP colmano le lacune nei dati strutturati dei prodotti e nella copia incentrata sull'acquirente per l'individuazione dei prodotti AI.
 role: Admin, User, Leader
-source-git-commit: f2cf82dad7ec3c86a3b9a0a5635556ac2e77dd05
+source-git-commit: 1289923f2ce126f0b4dd018715258b3afbf9cb1c
 workflow-type: tm+mt
-source-wordcount: '863'
+source-wordcount: '893'
 ht-degree: 0%
 ---
 # Rilevamento di prodotti AI
@@ -18,6 +18,10 @@ L&#39;individuazione dei prodotti è il modo in cui i consumatori trovano e valu
 - [!DNL Adobe Commerce] amministratori responsabili dell&#39;accesso ai dati, ai servizi e agli amministratori del catalogo.
 
 ## Perché l&#39;individuazione dei prodotti è importante
+
+Guarda il video seguente per scoprire perché è importante l’individuazione dei prodotti e come utilizzare Adobe Commerce per migliorare il modo in cui gli agenti di intelligenza artificiale accedono, comprendono e abbinano i prodotti agli intenti dell’acquirente.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3492329?captions=ita)
 
 Gli acquirenti spesso descrivono un bisogno, un uso o una preferenza, anziché cercare un nome di prodotto o un attributo tecnico esatto. Per far corrispondere tali richieste con i prodotti pertinenti, gli agenti di IA necessitano di informazioni sui prodotti strutturate e significative per gli acquirenti.
 
