@@ -25,7 +25,7 @@ La versione 2.1.4 risolve il problema dell’accesso con un Adobe ID quando l’
 
 ### Correzioni e miglioramenti {#fixes-2-1-4}
 
-![È stato risolto il problema ](../assets/fix.svg)**Accesso di Adobe ID a un URL amministratore personalizzato**. Ora puoi accedere con il tuo Adobe ID quando l&#39;URL amministratore utilizza un host o una porta diversa rispetto all&#39;URL di base dell&#39;archivio. In precedenza, l&#39;accesso non è riuscito con l&#39;errore `This page must be opened by the catalog-enrichment component.` Non sono necessarie modifiche alla configurazione.
+![È stato risolto il problema &#x200B;](../assets/fix.svg)**Accesso di Adobe ID a un URL amministratore personalizzato**. Ora puoi accedere con il tuo Adobe ID quando l&#39;URL amministratore utilizza un host o una porta diversa rispetto all&#39;URL di base dell&#39;archivio. In precedenza, l&#39;accesso non è riuscito con l&#39;errore `This page must be opened by the catalog-enrichment component.` Non sono necessarie modifiche alla configurazione.
 
 >[!IMPORTANT]
 >
