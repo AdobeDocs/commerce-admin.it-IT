@@ -221,7 +221,7 @@ Per eliminare i codici coupon, selezionare uno o più codici dall&#39;elenco. Se
 
 Dopo aver creato una [regola prezzo carrello](price-rules-cart.md), puoi aggiungere manualmente codici coupon personalizzati alla regola.
 
-1. Nella barra laterale _Amministratore_, vai a **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**e seleziona la regola a cui desideri aggiungere codici coupon personalizzati.
+1. Nella barra laterale _Amministratore_, vai a **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;e seleziona la regola a cui desideri aggiungere codici coupon personalizzati.
 
 1. Espandere la sezione **[!UICONTROL Manage Coupon Codes]** e fare clic su **[!UICONTROL Add Custom Coupon]**.
 
@@ -270,7 +270,7 @@ Quando l’opzione è disabilitata, le date di scadenza dei coupon vengono memor
 
 Se disponi di un elenco di codici coupon predefiniti, puoi allegarli alla regola del prezzo del carrello da un file CSV invece di aggiungere ogni codice singolarmente. Il file CSV può essere costituito da una singola colonna con i codici coupon o includere una data di scadenza facoltativa per ciascun codice.
 
-1. Nella barra laterale _Amministratore_, vai a **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**e seleziona la regola in cui desideri importare i codici coupon personalizzati.
+1. Nella barra laterale _Amministratore_, vai a **[!UICONTROL Marketing]** > _[!UICONTROL Promotions]_>**[!UICONTROL Cart Price Rules]**&#x200B;e seleziona la regola in cui desideri importare i codici coupon personalizzati.
 
 1. Espandere la sezione **[!UICONTROL Manage Coupon Codes]** e fare clic su **[!UICONTROL Import]**.
 
@@ -323,7 +323,7 @@ Se disponi di un elenco di codici coupon predefiniti, puoi allegarli alla regola
 
    ![Risultato importazione coupon](./assets/import-coupons-result.png){width="600" zoomable="yes"}
 
-Per monitorare l&#39;avanzamento e i risultati dettagliati dell&#39;importazione, fare clic su **[!UICONTROL View progress in Bulk Actions Log]** o passare a **[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**. Ogni importazione viene visualizzata come una singola voce in **[!UICONTROL Bulk Actions]**e selezionare una voce.
+Per monitorare l&#39;avanzamento e i risultati dettagliati dell&#39;importazione, fare clic su **[!UICONTROL View progress in Bulk Actions Log]** o passare a **[!UICONTROL System]** > _[!UICONTROL Action Log]_>**[!UICONTROL Bulk Actions]**. Ogni importazione viene visualizzata come una singola voce in **[!UICONTROL Bulk Actions]**&#x200B;e selezionare una voce.
 
 ## Rapporto Coupon
 
