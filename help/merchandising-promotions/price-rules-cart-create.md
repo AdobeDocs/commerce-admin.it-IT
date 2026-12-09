@@ -37,9 +37,9 @@ topic_v2:
     internal-label: Customer engagement
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: ce37b0c2df1f0d1b410cf3487e650d839ce4f8b5
 workflow-type: tm+mt
-source-wordcount: '3608'
+source-wordcount: '3712'
 ht-degree: 0%
 ---
 
@@ -61,9 +61,9 @@ Completa i passaggi seguenti per aggiungere una regola, descrivere le condizioni
 
 1. Per stabilire l&#39;[ambito](../getting-started/websites-stores-views.md#scope-settings) della regola, eseguire le operazioni seguenti:
 
-   - Selezionare **[!UICONTROL Websites]** in cui la promozione deve essere disponibile.
+   - Select **[!UICONTROL Websites]** dove la promozione sarà disponibile.
 
-   - Selezionare **[!UICONTROL Customer Groups]** a cui applicare la promozione.
+   - Select **[!UICONTROL Customer Groups]** a cui si applica la promozione.
 
      Se desideri che la promozione sia disponibile solo per i clienti registrati, **_non_** scegli l&#39;opzione `NOT LOGGED IN`.
 
@@ -90,6 +90,7 @@ Completa i passaggi seguenti per aggiungere una regola, descrivere le condizioni
 
    - ![Magento Open Source](../assets/open-source.svg) (solo Magento Open Source) Utilizza il _Calendario_ (![Icona Calendario](../assets/icon-calendar.png)) per scegliere l&#39;intervallo di date **[!UICONTROL From]** e **[!UICONTROL To]** per la promozione.
    - ![Adobe Commerce](../assets/adobe-logo.svg) (solo Adobe Commerce as a Cloud Service) Utilizza il _Calendario_ (![Icona Calendario](../assets/icon-calendar.png)) per scegliere l&#39;intervallo di date e ore **[!UICONTROL From]** e **[!UICONTROL To]** per la promozione.
+   - ![Adobe Commerce](../assets/adobe-logo.svg) (solo Adobe Commerce as a Cloud Service) Per assegnare a ogni [codice coupon personalizzato](price-rules-cart-coupon.md#method-3-custom-coupon-codes) la propria data di scadenza, impostare **[!UICONTROL Use individual coupon expiration dates]** su `Yes`. Questa opzione è disponibile quando **[!UICONTROL Coupon]** è impostato su `Specific Coupon` e **[!UICONTROL Use Auto Generation]** è disattivato. Ogni coupon smette di funzionare alla propria data di scadenza o alla data **[!UICONTROL To]** della regola, a seconda di quale dei due eventi si verifica per primo.
 
 1. Immettere un numero per definire **[!UICONTROL Priority]** di questa regola prezzo in relazione alle impostazioni Azione di altre regole prezzo attive contemporaneamente.
 
@@ -161,7 +162,7 @@ In questa fase vengono descritte le condizioni che devono essere soddisfatte aff
 
 1. Nella parte successiva della condizione, fai clic su _altro_ (**...**) collegamento per visualizzare il campo di input, quindi aprire _Selettore_ (![Icona elenco](../assets/icon-list-chooser.png)) per visualizzare la struttura delle categorie.
 
-1. Selezionare la casella di controllo della categoria che si desidera utilizzare come condizione per la regola prezzi e fare clic sull&#39;icona ![Aggiungi](../assets/icon-checkmark-green-circle.png) per accettare le selezioni della categoria.
+1. Select la casella di controllo della categoria che si desidera utilizzare come condizione per la regola dei prezzi e fare clic sull&#39;icona ![Aggiungi](../assets/icon-checkmark-green-circle.png) per accettare le selezioni della categoria.
 
    La condizione può essere basata su qualsiasi categoria figlio della [categoria principale](../catalog/category-root.md) dell&#39;archivio.
 
@@ -230,13 +231,13 @@ Puoi impostare una condizione per una regola del prezzo del carrello basata su u
 
 1. Espandere **[!UICONTROL Conditions]**, fare clic sull&#39;icona &quot;+&quot; e selezionare **[!UICONTROL Real-Time CDP Audience]** dall&#39;elenco.
 
-   ![Seleziona condizione pubblico Real-Time CDP](./assets/rtcdp-conditions.png){width="300"}
+   ![Condizione del pubblico di Select Real-Time CDP](./assets/rtcdp-conditions.png){width="300"}
 
-1. Seleziona _Altro_ (**...**) , fare clic su **[!UICONTROL Open Chooser]** e visualizzare tutti i tipi di pubblico di Real-Time CDP disponibili.
+1. Select _Altro_ (**...**) , fare clic su **[!UICONTROL Open Chooser]** e visualizzare tutti i tipi di pubblico di Real-Time CDP disponibili.
 
    ![Visualizza tipi di pubblico di Real-Time CDP](./assets/rtcdp-conditions-chooser.png){width="600" zoomable="yes"}
 
-1. Seleziona il pubblico Real-Time CDP da utilizzare per la regola del prezzo del carrello.
+1. Select il pubblico Real-Time CDP che desideri utilizzare per la regola del prezzo del carrello.
 
    | Opzione | Descrizione |
    |------|-----------|
@@ -267,7 +268,7 @@ Le azioni della regola prezzo del carrello descrivono il modo in cui i prezzi ve
    | `Fixed amount discount` | Consente di applicare uno sconto all&#39;articolo sottraendo un importo fisso dal prezzo originale di ciascun articolo idoneo nel carrello. Ad esempio: immetti `10` in [!UICONTROL Discount Amount] per un prezzo aggiornato inferiore di 10 dollari al prezzo originale. |
    | Sconto importo fisso per carrello intero | Sconta l&#39;intero carrello sottraendo un importo fisso dal totale del carrello. Ad esempio: immetti 10 in [!UICONTROL Discount Amount] per sottrarre $ 10 dal totale del carrello. Per impostazione predefinita, lo sconto si applica solo al subtotale del carrello. Per applicare lo sconto al subtotale e alla spedizione separatamente, utilizzare l&#39;opzione _[!UICONTROL Apply to Shipping Amount]_. |
    | `Buy X get Y free` | Definisce una quantità X che il cliente deve acquistare per ricevere gratuitamente una quantità Y **dello stesso prodotto/variante**. [!UICONTROL Discount Amount] è Y. Una quantità totale X+Y dello stesso articolo deve essere presente nel carrello o aggiunta al carrello per applicare lo sconto. |
-   | `Free Gift` | Aggiunge al carrello un regalo gratuito quando vengono soddisfatte le condizioni della regola. Selezionare il prodotto libero e la quantità da aggiungere al carrello. <br/><br/>**Nota:** ![Adobe Commerce](../assets/adobe-logo.svg) Questa è una funzionalità esclusiva disponibile solo in Adobe Commerce e non in Magento Open Source. ([Ulteriori informazioni](https://experienceleague.adobe.com/it/docs/commerce-admin/user-guides/home#product-editions)) <br/><br/>Questa funzionalità non è supportata nelle vetrine Luma. È accessibile tramite [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) ed è disponibile nelle vetrine di Edge Delivery Services (EDS). |
+   | `Free Gift` | Aggiunge al carrello un regalo gratuito quando vengono soddisfatte le condizioni della regola. Select il prodotto gratuito e la quantità da aggiungere al carrello. <br/><br/>**Nota:** ![Adobe Commerce](../assets/adobe-logo.svg) Questa è una funzionalità esclusiva disponibile solo in Adobe Commerce e non in Magento Open Source. ([Ulteriori informazioni](https://experienceleague.adobe.com/it/docs/commerce-admin/user-guides/home#product-editions)) <br/><br/>Questa funzionalità non è supportata nelle vetrine Luma. È accessibile tramite [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) ed è disponibile nelle vetrine di Edge Delivery Services (EDS). |
 
    {style="table-layout:auto"}
 
@@ -347,7 +348,7 @@ L&#39;etichetta viene visualizzata nella sezione dei totali dell&#39;ordine per 
 
 1. Utilizza i [filtri di ricerca](../getting-started/admin-workspace.md) per individuare i blocchi da associare alla regola.
 
-1. Seleziona la casella di controllo nella prima colonna per associare il blocco alla regola.
+1. Select la casella di controllo nella prima colonna per associare il blocco alla regola.
 
    Per ulteriori informazioni, consulta [Blocchi dinamici nelle regole di prezzo](../content-design/dynamic-blocks-price-rules.md).
 
@@ -376,9 +377,10 @@ Guarda questo video per scoprire come creare le regole di prezzo del carrello:
 | [!UICONTROL Active] | (Obbligatorio) Determina se la regola è attiva nell&#39;archivio. Opzioni: `Yes` / `No` |
 | [!UICONTROL Websites] | (Obbligatorio) Identifica i siti web in cui è possibile utilizzare la regola. |
 | [!UICONTROL Customer Groups] | (Obbligatorio) Identifica i gruppi di clienti a cui si applica la regola. |
-| [!UICONTROL Coupon] | (Obbligatorio) Indica se alla regola è associato un buono sconto. Opzioni: <br/>**[!UICONTROL No Coupon]**- Nessun coupon associato alla regola.<br/>**[!UICONTROL Specific Coupon]** - Un coupon specifico è associato alla regola. <br/>**[!UICONTROL Coupon Code]**- Quando richiesto, inserisci il codice coupon che il cliente deve inserire per usufruire della promozione.<br/>**[!UICONTROL Use Auto Generation]** - Selezionare la casella di controllo per generare automaticamente più codici coupon da utilizzare con la promozione. <br/>**[!UICONTROL Auto]**- Visualizza la sezione _[!UICONTROL Manage Coupon Codes]_&#x200B;per definire il formato dei codici coupon da generare. |
+| [!UICONTROL Coupon] | (Obbligatorio) Indica se alla regola è associato un buono sconto. Opzioni: <br/>**[!UICONTROL No Coupon]**- Nessun coupon associato alla regola.<br/>**[!UICONTROL Specific Coupon]** - Un coupon specifico è associato alla regola. <br/>**[!UICONTROL Coupon Code]**- Quando richiesto, inserisci il codice coupon che il cliente deve inserire per usufruire della promozione.<br/>**[!UICONTROL Use Auto Generation]** - Select la casella di controllo per generare automaticamente più codici coupon da utilizzare con la promozione. <br/>**[!UICONTROL Auto]**- Visualizza la sezione _[!UICONTROL Manage Coupon Codes]_&#x200B;per definire il formato dei codici coupon da generare. |
 | [!UICONTROL Uses per Coupon] | Determina quante volte è possibile utilizzare il codice coupon. Se non è previsto alcun limite, lasciare vuoto il campo. |
 | [!UICONTROL Uses per Customer] | Determina quante volte la regola del prezzo del carrello può essere utilizzata dallo stesso cliente registrato che appartiene a qualsiasi gruppo di clienti selezionato. Non si applica agli acquirenti ospiti che sono membri del gruppo di clienti NOT LOGGED IN o ai clienti che effettuano acquisti senza effettuare l’accesso ai propri account. Per nessun limite, lascia vuoto il campo. |
+| [!UICONTROL Use individual coupon expiration dates] | (Solo per Adobe Commerce as a Cloud Service) Disponibile quando **[!UICONTROL Coupon]** è impostato su `Specific Coupon` e **[!UICONTROL Use Auto Generation]** è disattivato. Quando è impostato su `Yes`, ogni codice coupon personalizzato smette di funzionare alla propria data di scadenza o alla data **[!UICONTROL To]** della regola, a seconda di quale dei due eventi si verifica per primo. Se è impostato su `No` (impostazione predefinita), le date di scadenza dei coupon vengono memorizzate ma non applicate. Vedi [Codici coupon personalizzati](price-rules-cart-coupon.md#method-3-custom-coupon-codes). |
 | [!UICONTROL Priority] | Numero che indica la priorità di questa regola rispetto ad altre. Le priorità dal più alto al più basso sono `0,1,2,3...` |
 | [!UICONTROL Public in RSS Feed] | Determina se la promozione è inclusa nel feed RSS pubblico del negozio. Opzioni: `Yes` / `No` |
 | [!UICONTROL From] | ![Magento Open Source](../assets/open-source.svg) (solo Magento Open Source) La prima data in cui è possibile utilizzare il coupon.<br><br>![Adobe Commerce](../assets/adobe-logo.svg) ([!DNL Adobe Commerce as a Cloud Service] solo) La data e l&#39;ora in cui è possibile utilizzare il coupon. |
@@ -419,7 +421,7 @@ Specifica le condizioni che devono essere soddisfatte prima che la regola del pr
 
 | Campo | Descrizione |
 |--- |--- |
-| [!UICONTROL Apply] | Determina il tipo di calcolo applicato all’acquisto. Opzioni: <br/>**[!UICONTROL Percent of product price discount]**- Consente di applicare uno sconto all&#39;articolo sottraendo una percentuale dal prezzo originale. Ad esempio: immettere `10` in _[!UICONTROL Discount Amount]_&#x200B;per un prezzo aggiornato inferiore del 10% rispetto al prezzo originale.<br/>**[!UICONTROL Fixed amount discount]**- Consente di applicare uno sconto all&#39;articolo sottraendo un importo fisso dal prezzo originale di ciascun articolo idoneo nel carrello. Ad esempio: immetti `10` in&#x200B;_[!UICONTROL Discount Amount]_ per un prezzo aggiornato inferiore di 10 dollari al prezzo originale. <br/>**[!UICONTROL Fixed amount discount for whole cart]**- Sconta l&#39;intero carrello sottraendo un importo fisso dal subtotale del carrello. Ad esempio: immetti `10` in _[!UICONTROL Discount Amount]_&#x200B;per sottrarre $ 10 dal subtotale del carrello. Per impostazione predefinita, lo sconto si applica solo al subtotale del carrello. Per applicare lo sconto al subtotale e alla spedizione separatamente, vedere_Applica all&#39;importo di spedizione _.<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**- Definisce una quantità che il cliente deve acquistare per ricevere una quantità gratuita. (Il&#x200B;_[!UICONTROL Discount Amount]_ è Y.) <br/>**[!UICONTROL Free Gift]**- Aggiunge un regalo gratuito al carrello quando vengono soddisfatte le condizioni della regola. Selezionare il prodotto libero e la quantità da aggiungere al carrello. ![Adobe Commerce](../assets/adobe-logo.svg) (solo Adobe Commerce). Questa funzione non è supportata nelle vetrine Luma. È accessibile tramite [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) ed è disponibile nelle vetrine di Edge Delivery Services (EDS). |
+| [!UICONTROL Apply] | Determina il tipo di calcolo applicato all’acquisto. Opzioni: <br/>**[!UICONTROL Percent of product price discount]**- Consente di applicare uno sconto all&#39;articolo sottraendo una percentuale dal prezzo originale. Ad esempio: immettere `10` in _[!UICONTROL Discount Amount]_&#x200B;per un prezzo aggiornato inferiore del 10% rispetto al prezzo originale.<br/>**[!UICONTROL Fixed amount discount]**- Consente di applicare uno sconto all&#39;articolo sottraendo un importo fisso dal prezzo originale di ciascun articolo idoneo nel carrello. Ad esempio: immetti `10` in&#x200B;_[!UICONTROL Discount Amount]_ per un prezzo aggiornato inferiore di 10 dollari al prezzo originale. <br/>**[!UICONTROL Fixed amount discount for whole cart]**- Sconta l&#39;intero carrello sottraendo un importo fisso dal subtotale del carrello. Ad esempio: immetti `10` in _[!UICONTROL Discount Amount]_&#x200B;per sottrarre $ 10 dal subtotale del carrello. Per impostazione predefinita, lo sconto si applica solo al subtotale del carrello. Per applicare lo sconto al subtotale e alla spedizione separatamente, vedere_Applica all&#39;importo di spedizione _.<br/>**[!UICONTROL Buy X Get Y Free (discount amount is Y)]**- Definisce una quantità che il cliente deve acquistare per ricevere una quantità gratuita. (Il&#x200B;_[!UICONTROL Discount Amount]_ è Y.) <br/>**[!UICONTROL Free Gift]**- Aggiunge un regalo gratuito al carrello quando vengono soddisfatte le condizioni della regola. Select il prodotto gratuito e la quantità da aggiungere al carrello. ![Adobe Commerce](../assets/adobe-logo.svg) (solo Adobe Commerce). Questa funzione non è supportata nelle vetrine Luma. È accessibile tramite [GraphQl](https://developer.adobe.com/commerce/webapi/graphql/schema/cart/mutations/select-free-gift/) ed è disponibile nelle vetrine di Edge Delivery Services (EDS). |
 | [!UICONTROL Discount Amount] | (Obbligatorio) L’importo dello sconto offerto. |
 | [!UICONTROL Maximum Qty Discount is Applied To] | Imposta il numero massimo di prodotti a cui può essere applicato lo sconto nello stesso acquisto. |
 | [!UICONTROL Discount Qty Step (Buy X)] | Imposta il numero di prodotti rappresentati da `X` in una promozione `Buy X Get Y Free`. Definisce inoltre quanti prodotti devono essere aggiunti al carrello insieme in batch per applicare `Fixed amount discount` e `Percent of product price discount` promozioni. |
