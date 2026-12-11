@@ -9,7 +9,7 @@ ht-degree: 1%
 ---
 # Creare regole del marchio per l’arricchimento dei cataloghi
 
-Le regole di governance dei marchi e dei marchi sono disponibili solo per l’arricchimento dei cataloghi. Non si applicano all’arricchimento della PDP. Queste regole definiscono i requisiti per i nomi e le descrizioni dei prodotti generati da [!DNL Commerce Catalog Agent]. Modifica o configura una regola predefinita per gli standard del brand predefiniti, quindi crea regole personalizzate per campagne, categorie di prodotto o marchi secondari specifici. Selezionare una regola quando si crea un processo [Arricchimento catalogo](catalog-enrichment.md).
+Le regole di governance dei marchi e dei marchi sono disponibili solo per l’arricchimento dei cataloghi. Non si applicano all’arricchimento della PDP. Queste regole definiscono i requisiti per i nomi e le descrizioni dei prodotti generati da [!DNL Commerce Catalog Agent]. Modifica o configura una regola predefinita per gli standard del brand predefiniti, quindi crea regole personalizzate per campagne, categorie di prodotto o marchi secondari specifici. Select una regola quando crei un processo [Arricchimento catalogo](catalog-enrichment.md).
 
 ## Governance del brand aperto
 
@@ -34,7 +34,7 @@ Ogni istanza di [!DNL Adobe Commerce] dispone esattamente di una regola predefin
 
 ### Regole personalizzate
 
-Puoi creare un numero qualsiasi di regole personalizzate per una campagna, una categoria di prodotto o un marchio secondario. Una regola personalizzata non viene applicata automaticamente. Selezionala durante la creazione di un processo di arricchimento del catalogo.
+Puoi creare un numero qualsiasi di regole personalizzate per una campagna, una categoria di prodotto o un marchio secondario. Una regola personalizzata non viene applicata automaticamente. Select durante la creazione di un processo di arricchimento del catalogo.
 
 Una regola personalizzata non eredita i valori dalla regola predefinita. Quando crei una regola personalizzata, puoi copiare i valori correnti della regola predefinita come punto di partenza unico. Le modifiche successive alla regola predefinita non aggiornano la regola personalizzata.
 

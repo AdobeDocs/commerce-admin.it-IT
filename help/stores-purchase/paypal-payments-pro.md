@@ -453,7 +453,7 @@ Utilizza _[!UICONTROL Frontend Experience Settings]_&#x200B;per scegliere quali 
 
    ![Impostazioni esperienza front-end](../configuration-reference/sales/assets/payment-methods-paypal-payments-advanced-frontend-experience-settings1.png){width="600" zoomable="yes"}
 
-1. Seleziona **[!UICONTROL PayPal Product Logo]** che vuoi visualizzare nel blocco PayPal del tuo Negozio.
+1. Select il **[!UICONTROL PayPal Product Logo]** che desideri visualizzare nel blocco PayPal del tuo Negozio.
 
    I logo PayPal sono disponibili in quattro stili e due dimensioni:
 
