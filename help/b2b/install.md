@@ -36,7 +36,7 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '1322'
 ht-degree: 0%
@@ -80,7 +80,7 @@ L&#39;estensione Adobe Commerce B2B `magento/extension-b2b` è disponibile per t
 
 >[!ENDSHADEBOX]
 
-Installare l&#39;estensione B2B (`magento/b2b-extension`) tramite Composer. L’estensione è un metapacchetto di compositore che include la raccolta di moduli che abilitano le funzionalità B2B per un’istanza di Adobe Commerce. Per un elenco dei moduli inclusi, vedere [Pacchetti B2B](packages.md).
+Installare l&#39;estensione B2B (`magento/extension-b2b`) tramite Composer. L’estensione è un metapacchetto di compositore che include la raccolta di moduli che abilitano le funzionalità B2B per un’istanza di Adobe Commerce. Per un elenco dei moduli inclusi, vedere [Pacchetti B2B](packages.md).
 
 >[!BEGINTABS]
 
@@ -218,7 +218,7 @@ Per evitare possibili problemi di elaborazione o ritardi, aggiungi i seguenti pa
 
 - `--batch-size <value>`: consente di limitare le risorse di sistema utilizzate dai consumatori (CPU, memoria). L’utilizzo di batch più piccoli riduce l’utilizzo delle risorse e, pertanto, rallenta l’elaborazione.  Se specificato, i messaggi in una coda vengono utilizzati in batch di `<value>` ciascuno. Questa opzione è applicabile solo al consumatore batch. Se `--batch-size` non è definito, il consumer batch riceve tutti i messaggi disponibili in una coda.
 
-Per informazioni sulle opzioni di configurazione aggiuntive, vedere [Specific-configuration](https://experienceleague.adobe.com//en/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues?lang=it#specific-configuration).
+Per informazioni sulle opzioni di configurazione aggiuntive, vedere [Specific-configuration](https://experienceleague.adobe.com/it/docs/commerce-operations/configuration-guide/message-queues/manage-message-queues#specific-configuration).
 
 ### Avvia consumer di messaggi
 

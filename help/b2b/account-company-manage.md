@@ -45,7 +45,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a7f68c3aa26f7be14a6a247ba8f7c8c032421b46
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
 source-wordcount: '2804'
 ht-degree: 0%
@@ -83,11 +83,11 @@ Puoi gestire gli account singolarmente o in gruppi.
 
 - Visualizzare o modificare le impostazioni di configurazione per un singolo account società selezionando **[!UICONTROL Edit]** nella colonna **[!UICONTROL Action]** per il record account società.
 
-  ![Selezionare l&#39;azione da applicare alle società selezionate](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
+  ![Azione Select da applicare alle società selezionate](assets/companies-change-settings-edit-selection.png){width="675" zoomable="yes"}
 
-- Visualizzare o modificare un gruppo di account società selezionati utilizzando le opzioni disponibili nel controllo [!UICONTROL Actions]** sopra la griglia.
+- Visualizzare o modificare un gruppo di account società selezionati utilizzando le opzioni disponibili nel controllo [!UICONTROL Actions] sopra la griglia.
 
-  ![Selezionare l&#39;azione da applicare alle società selezionate](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
+  ![Azione Select da applicare alle società selezionate](assets/companies-change-settings-mass-action-selection.png){width="675" zoomable="yes"}
 
 Per istruzioni sull’applicazione di ciascuna azione, consulta le sezioni seguenti.
 
@@ -120,7 +120,7 @@ Metodo 2: **Dalla pagina di modifica account**
 
 1. Nella colonna _Azioni_ all&#39;estrema destra, seleziona [!UICONTROL **Modifica**].
 
-1. Selezionare la scheda [!UICONTROL **Informazioni account**].
+1. Select: scheda [!UICONTROL **Informazioni account**].
 
 1. Imposta [!UICONTROL **Cliente attivo**] su `Yes` o `No`.
 
@@ -206,7 +206,7 @@ Metodo 2: **Modifica completa**
 
 1. Nella griglia individuare il record società da modificare.
 
-1. Selezionare **[!UICONTROL Edit]** dalla colonna _[!UICONTROL Action]_.
+1. Select **[!UICONTROL Edit]** dalla colonna _[!UICONTROL Action]_.
 
 1. Apportare le modifiche necessarie alle informazioni aziendali.
 

@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1263'
 ht-degree: 0%
 ---
 # Scansione di sicurezza
@@ -204,7 +204,11 @@ Per impostare e configurare lo strumento Security Scan per il tuo sito Adobe Com
 
 1. Immettere **[!UICONTROL Email Address]** dove si desidera ricevere le notifiche delle scansioni completate e degli aggiornamenti di sicurezza.
 
-   ![Indirizzo e-mail](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>Solo l&#39;account che ha configurato l&#39;analisi di un sito può visualizzare i report nel [dashboard Analisi sicurezza](https://account.magento.com/scanner/websites/grid/). Altri utenti possono impostare le proprie scansioni per visualizzare i rapporti online. Per condividere i report di analisi per e-mail, specificare i destinatari nel campo **[!UICONTROL Receive report notifications and security updates at]** durante la configurazione dell&#39;analisi automatica.
+
+    ![Indirizzo e-mail](./assets/scan-notification-email.png){width=&quot;400&quot; zoomable=&quot;yes&quot;}
 
 1. Al termine, fare clic su **[!UICONTROL Submit]**.
 
