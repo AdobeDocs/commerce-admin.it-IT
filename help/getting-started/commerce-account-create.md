@@ -35,9 +35,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 456a5854b8cd7af3f29c1b2458f4d965ae44fa32
+source-git-commit: 72e6f71abd46b4e89323275783659c03e9d69c49
 workflow-type: tm+mt
-source-wordcount: '1779'
+source-wordcount: '1931'
 ht-degree: 0%
 ---
 # Crea e accedi al tuo account [!DNL Commerce]
@@ -80,8 +80,7 @@ Chiunque può creare un account [!DNL Commerce] gratuito. L&#39;indirizzo di pos
 >
 >Utilizzare un Adobe ID per creare e accedere a un account [!DNL Commerce].
 >
->- Se non si dispone di un account [!DNL Commerce], è possibile crearne uno durante il processo di registrazione.
->- Se disponi già di un account [!DNL Commerce] ma non di un Adobe ID, consulta [Accedi al tuo [!DNL Commerce] account](#sign-in-to-your-commerce-account).
+>Se sei un nuovo Proprietario della licenza o un proprietario di account esistente che non ha effettuato l’accesso da agosto 2022, devi creare o accedere con un Adobe ID utilizzando lo stesso indirizzo e-mail del tuo ID MAGE. Prima di poter concedere [l&#39;accesso condiviso](#providing-shared-access-to-your-commerce-account) o generare le chiavi API di [!DNL Commerce] Services, devi collegare il tuo Adobe ID al tuo ID MAGE. Consulta [Accedi al tuo [!DNL Commerce] account](#sign-in-to-your-commerce-account).
 
 1. Vai alla [[!DNL Commerce] pagina di accesso dell&#39;account](https://account.magento.com/customer/account/login/).
 
@@ -111,7 +110,9 @@ Chiunque può creare un account [!DNL Commerce] gratuito. L&#39;indirizzo di pos
 
 ## Accedi al tuo account [!DNL Commerce] {#sign-in-to-your-commerce-account}
 
-Per accedere all&#39;account [!DNL Commerce] è necessario un Adobe ID. Gli utenti con account ID MAGE meno recenti che non hanno effettuato l’accesso da agosto 2022 devono creare un Adobe ID durante la procedura di accesso utilizzando lo stesso indirizzo e-mail.
+Per accedere all&#39;account [!DNL Commerce] è necessario un Adobe ID. Se appartieni a uno dei seguenti gruppi, devi collegare un’Adobe ID utilizzando lo stesso indirizzo e-mail del MAGEID:
+- **Nuovi proprietari licenza**: la licenza Commerce è stata recentemente fornita con un MAGEID e non è ancora stata collegata a un Adobe ID.
+- **Titolari di account legacy**: disponi di un account MAGEID precedente e non hai effettuato l&#39;accesso da agosto 2022.
 
 1. Vai alla [[!DNL Commerce] pagina di accesso dell&#39;account](https://account.magento.com/customer/account/login/).
 
@@ -160,6 +161,7 @@ La tabella seguente mostra cosa fare con l’Adobe ID e l’ID MAGE in ogni situ
 | Cliente [!DNL Commerce] legacy con ID MAGE precedente | Ha un ID immagine storico ma non Adobe ID | Crea un Adobe ID in <https://account.adobe.com> utilizzando la stessa e-mail dell&#39;ID immagine esistente | Accedi alla [[!DNL Commerce] pagina di accesso dell&#39;account](https://account.magento.com/customer/account/login) utilizzando **[!UICONTROL Sign in with Adobe ID]** | L&#39;ID immagine esistente è collegato al nuovo Adobe ID |
 | Trasferimento dell’account a un nuovo proprietario o indirizzo e-mail | Il percorso corretto dipende dal fatto che il proprietario corrente e il nuovo proprietario abbiano già ID Adobe e ID MAGE | Identifica il tipo di trasferimento in [Trasferisci un account Adobe Commerce](commerce-account-transfer.md). Alcuni percorsi di trasferimento utilizzano un indirizzo e-mail temporaneo. | Una volta completate le modifiche dell’e-mail di Adobe ID, il nuovo proprietario invia una richiesta di supporto in modo che il Supporto possa aggiornare i record dell’account. | Il nuovo proprietario dispone dell&#39;account [!DNL Commerce]. La proprietà del progetto cloud non cambia. |
 | Utilizza solo l’accesso al progetto cloud (accounts.magento.cloud) | Può accedere al progetto cloud ma non all&#39;account [!DNL Commerce] classico. | Continua a utilizzare Adobe ID per il progetto cloud | Se sono necessarie le licenze di Marketplace, accedi anche alla [[!DNL Commerce] pagina di accesso dell&#39;account](https://account.magento.com/customer/account/login) con lo stesso Adobe ID. | Vengono creati un account [!DNL Commerce] classico e un ID MAGE, collegati all&#39;Adobe ID. L’accesso al progetto cloud rimane separato. Per connettere gli accessi account.magento.cloud e Magento.com, consulta [Collegamento Magento.com e accessi account.magento.cloud](https://experienceleague.adobe.com/it/docs/commerce-knowledge-base/kb/faq/linking-magento-com-and-accounts-magento-cloud-account-logins). |
+| Nuovo proprietario della licenza con un MAGEID appena fornito | Sono state create una nuova licenza di [!DNL Commerce] e un nuovo MAGEID per il tuo indirizzo e-mail, ma non hai ancora effettuato l&#39;accesso o collegato un Adobe ID. | Accedi alla [pagina di accesso dell&#39;account Commerce](https://account.magento.com) utilizzando **[!UICONTROL Sign in with Adobe ID]**. | Immetti l’indirizzo e-mail corrispondente a quello della licenza, oppure crea un nuovo Adobe ID all’indirizzo account.adobe.com utilizzando lo stesso indirizzo e-mail. | Il tuo Adobe ID è collegato al nuovo MAGEID, che consente di sbloccare i diritti dell&#39;account [!DNL Commerce] e di concedere l&#39;accesso condiviso. |
 
 Se si prevedono [!DNL Commerce] adesioni ma non viene visualizzato un ID MAGE, accedere all&#39;[[!DNL Commerce] account](https://account.magento.com/customer/account/login) con Adobe ID che utilizza l&#39;indirizzo e-mail associato a tali adesioni. Se l’ID immagine o i diritti non vengono ancora visualizzati, contatta il Supporto tecnico o il proprietario dell’account.
 
