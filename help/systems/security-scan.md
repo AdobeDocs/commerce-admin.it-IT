@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 99c63c81b0c8211bb765e4da970f71fc31df7713
 workflow-type: tm+mt
-source-wordcount: '1203'
+source-wordcount: '1263'
 ht-degree: 0%
 ---
 # Scansione di sicurezza
@@ -50,7 +50,7 @@ Monitora i siti Adobe Commerce e Magento Open Source per individuare rischi per 
 - Accedi ai report cronologici di sicurezza che tengono traccia e monitorano l’avanzamento dei siti.
 - Accedere al rapporto di scansione che mostra i controlli riusciti e non riusciti, con le azioni consigliate.
 
-Lo strumento di analisi della sicurezza è disponibile gratuitamente nel dashboard dell&#39;[account Commerce/Magento](../getting-started/commerce-account-create.md). Per informazioni tecniche, vedere [Configurare lo strumento di analisi della sicurezza](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool) nella _Guida di Commerce sull&#39;infrastruttura cloud_.
+Lo strumento di analisi della sicurezza è disponibile gratuitamente nel dashboard dell&#39;[account Commerce/Magento](../getting-started/commerce-account-create.md). Per informazioni tecniche, vedere [Configurare lo strumento di analisi della sicurezza](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/overview#set-up-the-security-scan-tool) nella _Guida di Commerce sull&#39;infrastruttura cloud_.
 
 ![Strumento Analisi protezione](./assets/magento-security-scan.png){width="600" zoomable="yes"}
 
@@ -103,7 +103,7 @@ Per impostare e configurare lo strumento Security Scan per il tuo sito Adobe Com
 
    1. Al termine, fare clic su **[!UICONTROL Save Configuration]**.
 
-1. Torna alla pagina _[!UICONTROL Security Scan]_&#x200B;nel tuo account Commerce e fai clic su **[!UICONTROL Verify Confirmation Code]**&#x200B;per stabilire la proprietà del dominio.
+1. Torna alla pagina _[!UICONTROL Security Scan]_nel tuo account Commerce e fai clic su **[!UICONTROL Verify Confirmation Code]**per stabilire la proprietà del dominio.
 
 >[!TAB vetrina PWA]
 
@@ -145,7 +145,7 @@ Per impostare e configurare lo strumento Security Scan per il tuo sito Adobe Com
 
       Al termine del processo di generazione, le modifiche verranno distribuite nella vetrina PWA.
 
-1. Torna alla pagina _[!UICONTROL Security Scan]_&#x200B;nel tuo account Commerce e fai clic su **[!UICONTROL Verify Confirmation Code]**&#x200B;per stabilire la proprietà del dominio.
+1. Torna alla pagina _[!UICONTROL Security Scan]_nel tuo account Commerce e fai clic su **[!UICONTROL Verify Confirmation Code]**per stabilire la proprietà del dominio.
 
 >[!TAB AEM Storefront]
 
@@ -178,7 +178,7 @@ Per impostare e configurare lo strumento Security Scan per il tuo sito Adobe Com
 
    Al termine del processo di generazione, le modifiche verranno distribuite nella parte anteriore dello store di AEM.
 
-1. Torna alla pagina _[!UICONTROL Security Scan]_&#x200B;nel tuo account Commerce e fai clic su **[!UICONTROL Verify Confirmation Code]**&#x200B;per stabilire la proprietà del dominio.
+1. Torna alla pagina _[!UICONTROL Security Scan]_nel tuo account Commerce e fai clic su **[!UICONTROL Verify Confirmation Code]**per stabilire la proprietà del dominio.
 
 >[!ENDTABS]
 
@@ -204,7 +204,11 @@ Per impostare e configurare lo strumento Security Scan per il tuo sito Adobe Com
 
 1. Immettere **[!UICONTROL Email Address]** dove si desidera ricevere le notifiche delle scansioni completate e degli aggiornamenti di sicurezza.
 
-   ![Indirizzo e-mail](./assets/scan-notification-email.png){width="400" zoomable="yes"}
+>
+>
+>Solo l&#39;account che ha configurato l&#39;analisi di un sito può visualizzare i report nel [dashboard Analisi sicurezza](https://account.magento.com/scanner/websites/grid/). Altri utenti possono impostare le proprie scansioni per visualizzare i rapporti online. Per condividere i report di analisi per e-mail, specificare i destinatari nel campo **[!UICONTROL Receive report notifications and security updates at]** durante la configurazione dell&#39;analisi automatica.
+
+    ![Indirizzo e-mail](./assets/scan-notification-email.png){width=&quot;400&quot; zoomable=&quot;yes&quot;}
 
 1. Al termine, fare clic su **[!UICONTROL Submit]**.
 
@@ -237,7 +241,7 @@ Di seguito sono riportati alcuni scenari comuni in cui è possibile contrassegna
 
 Per gestire gli errori di scansione identificati come falsi positivi, effettua le seguenti operazioni:
 
-1. Dalla pagina _[!UICONTROL Monitored Websites]_, fare clic su **[!UICONTROL View Report]**&#x200B;per il sito che si desidera gestire.
+1. Dalla pagina _[!UICONTROL Monitored Websites]_, fare clic su **[!UICONTROL View Report]**per il sito che si desidera gestire.
 
 1. Nella visualizzazione report, individuare la scansione non riuscita che si desidera contrassegnare come falso positivo.
 
@@ -247,7 +251,7 @@ Per gestire gli errori di scansione identificati come falsi positivi, effettua l
 
 1. Fai clic su **[!UICONTROL Apply Changes]** per salvare la selezione.
 
-L&#39;errore di scansione ignorato viene spostato nella sezione _[!UICONTROL Ignored Results]_&#x200B;ed è escluso dal punteggio di rischio.
+L&#39;errore di scansione ignorato viene spostato nella sezione _[!UICONTROL Ignored Results]_ed è escluso dal punteggio di rischio.
 
 ### Interrompi ignoramento errori di scansione
 
@@ -261,7 +265,7 @@ Se è necessario ripristinare un errore di scansione precedentemente ignorato ne
 
 1. Fai clic su **[!UICONTROL Apply Changes]** per salvare la selezione.
 
-L&#39;errore di scansione torna alla sezione _[!UICONTROL Failed Scans]_&#x200B;ed è incluso nel punteggio di rischio.
+L&#39;errore di scansione torna alla sezione _[!UICONTROL Failed Scans]_ed è incluso nel punteggio di rischio.
 
 ### Visualizza errori di scansione ignorati
 
