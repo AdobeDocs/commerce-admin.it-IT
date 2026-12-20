@@ -31,9 +31,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '658'
+source-wordcount: '656'
 ht-degree: 0%
 ---
 # Regole di approvazione ordini fornitore
@@ -61,7 +61,7 @@ I flussi di approvazione degli ordini di acquisto supportano metodi di pagamento
 
 ## Impostazione regola di approvazione
 
-Con le autorizzazioni [&#x200B; richieste per il ruolo](account-company-roles-permissions.md), i clienti B2B possono impostare regole di approvazione per applicare i criteri aziendali facendo clic su **[!UICONTROL Approval Rules]** nel pannello a sinistra per il proprio account cliente.
+Con le autorizzazioni [ richieste per il ruolo](account-company-roles-permissions.md), i clienti B2B possono impostare regole di approvazione per applicare i criteri aziendali facendo clic su **[!UICONTROL Approval Rules]** nel pannello a sinistra per il proprio account cliente.
 
 ![Regole di approvazione società](./assets/approval-rules.png){width="700" zoomable="yes"}
 
@@ -71,7 +71,7 @@ Per creare una regola di approvazione, il cliente completa i passaggi seguenti:
 
 1. Se necessario, modifica la regola da **[!UICONTROL Enabled]** a **[!UICONTROL Disabled]**.
 
-   La regola è abilitata come impostazione predefinita, ma un cliente può crearla utilizzando un’impostazione disabilitata e quindi abilitarla in un secondo momento quando è pronto per applicarla.
+   La regola è abilitata per impostazione predefinita, ma un cliente può crearla utilizzando un’impostazione disabilitata e quindi abilitarla in un secondo momento quando è pronto per applicarla.
 
 1. Per **[!UICONTROL Rule name]**, immette un nome breve ma descrittivo per la regola, ad esempio `Orders less than $100`.
 
@@ -175,4 +175,4 @@ Per rimuovere una regola di approvazione esistente, un cliente può completare i
 
 Guarda questo video per scoprire di più sulle approvazioni degli ordini d’acquisto:
 
->[!VIDEO](https://video.tv.adobe.com/v/3410766?captions=ita&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/344450?quality=12&learn=on)

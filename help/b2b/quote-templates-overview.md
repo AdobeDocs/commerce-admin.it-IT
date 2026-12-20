@@ -42,9 +42,9 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 25248751a94355dc814e4e554641f8157fcaa6b4
 workflow-type: tm+mt
-source-wordcount: '1285'
+source-wordcount: '1241'
 ht-degree: 0%
 ---
 # Caso di utilizzo e flussi di lavoro dei modelli di preventivo
@@ -84,9 +84,7 @@ I modelli di preventivo possono essere avviati dall&#39;acquirente o dal vendito
 
   ![Venditore che avvia un preventivo dell&#39;acquirente dalla griglia Preventivi nell&#39;Amministratore](./assets/quote-template-create-from-grid.png){width="700" zoomable="yes"}
 
-  Quando il venditore crea il modello di preventivo, la data di scadenza ([!UICONTROL Valid until] campo data) viene impostata automaticamente su 180 giorni. Se il buyer ha creato il modello, la data di scadenza è vuota.  L&#39;acquirente deve impostare la data di scadenza prima di inviare nuovamente il modello all&#39;acquirente per la revisione.
-
-  Quando il venditore crea il modello di preventivo, la data di scadenza (*[!UICONTROL Valid until]* campo data) viene impostata automaticamente su 180 giorni. Se il buyer ha creato il modello, la data di scadenza è vuota.  L&#39;acquirente deve impostare la data di scadenza prima di inviare nuovamente il modello all&#39;acquirente per la revisione.
+  Quando il venditore crea il modello di preventivo, la data di scadenza (*[!UICONTROL Valid until]* campo data) viene impostata automaticamente su 180 giorni. Se il buyer ha creato il modello, la data di scadenza è vuota. L&#39;acquirente deve impostare la data di scadenza prima di inviare il modello al venditore per la revisione.
 
 **Passaggio 2: revisione e negoziazione preventivo (revisione)**
 
