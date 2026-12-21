@@ -43,7 +43,7 @@ ht-degree: 0%
 
 >[!NOTE]
 >
->Questa funzionalità è disponibile per **Adobe Commerce su cloud o locale** integrato con Adobe Commerce Optimizer tramite [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/en/docs/commerce/aco-optimizer-connector/overview).
+>Questa funzionalità è disponibile per **Adobe Commerce su cloud o locale** integrato con Adobe Commerce Optimizer tramite [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/it/docs/commerce/aco-optimizer-connector/overview).
 
 Gli attributi di categoria sono campi aggiuntivi utilizzati per descrivere le categorie nel catalogo. Ad esempio, puoi aggiungere campi per un sottotitolo di categoria o un riepilogo. La configurazione dell’archivio definisce gli attributi disponibili quando configuri una categoria.
 
