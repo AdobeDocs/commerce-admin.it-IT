@@ -56,7 +56,7 @@ Gli attributi di categoria sono campi aggiuntivi utilizzati per descrivere le ca
 
 ## Gestire gli attributi di categoria
 
-Nella pagina _[!UICONTROL Category Attributes]_sono visualizzati gli attributi disponibili per le categorie.
+Nella pagina _[!UICONTROL Category Attributes]_&#x200B;sono visualizzati gli attributi disponibili per le categorie.
 
 ![Griglia attributi categoria](./assets/category-attributes-grid.png){width="600" zoomable="yes"}
 
@@ -71,7 +71,7 @@ La griglia contiene le seguenti informazioni:
 
 {style="table-layout:auto"}
 
-Utilizzare i [controlli filtro](../getting-started/admin-grid-controls.md) per trovare un attributo di categoria nella griglia. Utilizzare il menu **[!UICONTROL Select]** nella colonna _[!UICONTROL Action]_per gestire un attributo.
+Utilizzare i [controlli filtro](../getting-started/admin-grid-controls.md) per trovare un attributo di categoria nella griglia. Utilizzare il menu **[!UICONTROL Select]** nella colonna _[!UICONTROL Action]_&#x200B;per gestire un attributo.
 
 ## Creare un attributo di categoria
 
