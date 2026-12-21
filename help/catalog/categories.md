@@ -30,13 +30,11 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a3817847081e56272e3677dede02d992e760a2d4
+source-git-commit: 141c7ead6ed329ad6754227ab978abd9d6e44328
 workflow-type: tm+mt
-source-wordcount: 215
-ht-degree: 3%
-
+source-wordcount: '255'
+ht-degree: 2%
 ---
-
 # Panoramica sulle categorie
 
 Prima di aggiungere prodotti al catalogo, è necessario stabilire la struttura di categoria di base del catalogo. I prodotti possono essere assegnati a zero o più categorie. In genere, le categorie vengono create in anticipo, prima che i prodotti vengano aggiunti al catalogo. Tuttavia, puoi anche aggiungere al volo le categorie __ durante la creazione di un prodotto. La struttura delle categorie del catalogo si riflette nel menu principale, o [navigazione superiore](navigation-top.md), dell&#39;archivio.
@@ -57,9 +55,11 @@ Prima di aggiungere prodotti al catalogo, è necessario stabilire la struttura d
 >
 >Gli amministratori con restrizioni non hanno accesso alle categorie principali e non possono creare sottocategorie, a meno che non abbiano accesso a tutti i siti Web.
 
+Gli attributi di categoria forniscono campi aggiuntivi che è possibile utilizzare per descrivere le categorie nel catalogo. Gli attributi disponibili quando configuri una categoria vengono creati e gestiti come parte della configurazione della vista archivio. Per ulteriori informazioni, vedere [Attributi categoria](categories-attributes.md).
+
 ## Risorse per la risoluzione dei problemi
 
 Per informazioni sulla risoluzione dei problemi relativi alle categorie, vedere i seguenti articoli della Knowledge Base di supporto Commerce:
 
-- [Le modifiche alle categorie non vengono salvate](https://experienceleague.adobe.com/it/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
-- [Menu principale (Categorie) non visualizzato nelle pagine secondarie con Fastly abilitato](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-40708)
+- [Le modifiche alle categorie non vengono salvate](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/changes-to-categories-are-not-being-saved)
+- [Menu principale (Categorie) non visualizzato nelle pagine secondarie con Fastly abilitato](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-40708)

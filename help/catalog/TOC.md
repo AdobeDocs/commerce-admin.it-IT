@@ -4,9 +4,9 @@ user-guide-description: Informazioni complete sulle funzioni di gestione dei cat
 breadcrumb-title: Gestione catalogo
 role: Admin, Leader, User
 feature: Catalog Management
-source-git-commit: 0e60b2175ace55a37507a68444b5afca807cb631
+source-git-commit: 184109937d7d58d15dcd6658dce6f6a298e335d9
 workflow-type: tm+mt
-source-wordcount: '250'
+source-wordcount: '252'
 ht-degree: 1%
 ---
 
@@ -31,6 +31,7 @@ ht-degree: 1%
     + [Gestire i termini di ricerca](search-terms.md)
 + Categorie {#categories}
   + [Panoramica sulle categorie](categories.md)
+  + [Attributi categoria](categories-attributes.md)
   + [Categoria principale e gerarchia](category-root.md)
   + [Categorie nascoste](category-hidden.md)
   + Creare e aggiornare le categorie {#create}
@@ -96,4 +97,4 @@ ht-degree: 1%
     + [Creare ed eliminare attributi](attribute-product-create.md)
     + [Aggiornamenti in blocco](bulk-product-attribute-update.md)
     + [Set di attributi](attribute-sets.md)
-+ [Torna a Guide utente amministratore](https://experienceleague.adobe.com/it/docs/commerce-admin/user-guides/home)
++ [Torna a Guide utente amministratore](https://experienceleague.adobe.com/en/docs/commerce-admin/user-guides/home)
