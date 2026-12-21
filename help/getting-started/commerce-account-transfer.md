@@ -42,9 +42,9 @@ Con il cambiare delle responsabilità aziendali, potrebbe essere necessario tras
 >
 >Utilizzare i passaggi seguenti solo per trasferimenti di licenze standard da un utente a un altro all&#39;interno della stessa organizzazione.
 >
->Se il trasferimento comporta un nuovo contratto o una modifica organizzativa, ad esempio una ristrutturazione, una fusione o un&#39;acquisizione, vedere [Trasferimento della licenza a causa della ristrutturazione](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25234) o [Inviare una richiesta di supporto](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case). Includi i dettagli del contratto in modo che il supporto Adobe Commerce possa valutare la struttura del tuo account.
+>Se il trasferimento comporta un nuovo contratto o una modifica organizzativa, ad esempio una ristrutturazione, una fusione o un&#39;acquisizione, vedere [Trasferimento della licenza a causa della ristrutturazione](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-25234) o [Inviare una richiesta di supporto](https://experienceleague.adobe.com/it/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case). Includi i dettagli del contratto in modo che il supporto Adobe Commerce possa valutare la struttura del tuo account.
 
-Le informazioni seguenti descrivono il processo di trasferimento di un account Adobe Commerce (MAGEID). Non include modifiche ad Adobe Commerce sulla proprietà del progetto di infrastruttura cloud o sulla proprietà [!DNL New Relic]. Per ulteriori informazioni sull&#39;accesso ai progetti cloud, vedere [Gestire l&#39;accesso degli utenti](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access) nella _Guida di Commerce sull&#39;infrastruttura cloud_.
+Le informazioni seguenti descrivono il processo di trasferimento di un account Adobe Commerce (MAGEID). Non include modifiche ad Adobe Commerce sulla proprietà del progetto di infrastruttura cloud o sulla proprietà [!DNL New Relic]. Per ulteriori informazioni sull&#39;accesso ai progetti cloud, vedere [Gestire l&#39;accesso degli utenti](https://experienceleague.adobe.com/it/docs/commerce-on-cloud/user-guide/project/user-access) nella _Guida di Commerce sull&#39;infrastruttura cloud_.
 
 >[!IMPORTANT]
 >
@@ -52,7 +52,7 @@ Le informazioni seguenti descrivono il processo di trasferimento di un account A
 >
 >Esamina le estensioni di Marketplace prima di avviare un trasferimento di account. Le estensioni e le chiavi di accesso sono associate agli ID MAGE. All&#39;avvio del trasferimento, l&#39;accesso alle estensioni acquistate in Accesso condiviso viene perso. Il processo standard di trasferimento dell’account non trasferisce gli acquisti di estensione a un altro account; potrebbe essere necessario richiedere un rimborso e riacquistare le estensioni nell’ambito del conto previsto. Se il trasferimento fa parte della ristrutturazione della licenza, contatta il supporto Adobe Commerce per confermare se è applicabile un processo di trasferimento separato.
 >
->Prima di richiedere il trasferimento dell&#39;account, assicurati che il nuovo proprietario recuperi gli ID ordine per gli acquisti da [loro [!DNL Commerce Marketplace] account](https://commercemarketplace.adobe.com/sales/order/history/) e richieda un rimborso al [[!DNL Commerce Marketplace] team](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case). Gli acquisti di estensione non possono essere trasferiti a un account diverso.
+>Prima di richiedere il trasferimento dell&#39;account, assicurati che il nuovo proprietario recuperi gli ID ordine per gli acquisti da [loro [!DNL Commerce Marketplace] account](https://commercemarketplace.adobe.com/sales/order/history/) e richieda un rimborso al [[!DNL Commerce Marketplace] team](https://experienceleague.adobe.com/it/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case). Gli acquisti di estensione non possono essere trasferiti a un account diverso.
 >
 >Inoltre, pianifica di generare nuove chiavi di accesso per l’ID immagine ricevente e di aggiornare le credenziali del Compositore utilizzate dalle distribuzioni. Completa l’estensione applicabile e i passaggi chiave prima di avviare il trasferimento dell’account.
 
@@ -164,7 +164,7 @@ Completa questi passaggi per associare l’Adobe ID del proprietario corrente a 
 
 >[!NOTE]
 >
->Se non riesci ad accedere all’e-mail del proprietario corrente, chiedi al tuo team IT di configurare l’inoltro e-mail per l’indirizzo e-mail dell’account nel sistema e-mail dell’azienda. Se non è possibile configurare l&#39;inoltro di posta elettronica, verificare che il nuovo proprietario dell&#39;account disponga di un Adobe ID, quindi [inviare una richiesta di supporto](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) con tutti i dettagli necessari per avviare il trasferimento dell&#39;account.
+>Se non riesci ad accedere all’e-mail del proprietario corrente, chiedi al tuo team IT di configurare l’inoltro e-mail per l’indirizzo e-mail dell’account nel sistema e-mail dell’azienda. Se non è possibile configurare l&#39;inoltro di posta elettronica, verificare che il nuovo proprietario dell&#39;account disponga di un Adobe ID, quindi [inviare una richiesta di supporto](https://experienceleague.adobe.com/it/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) con tutti i dettagli necessari per avviare il trasferimento dell&#39;account.
 
 1. Passa a [account.adobe.com](https://account.adobe.com/) e completa l&#39;accesso ad Adobe.
 
@@ -207,17 +207,17 @@ Dopo che il nuovo proprietario avrà verificato l&#39;indirizzo e-mail, continua
 ## Hai bisogno di assistenza per il trasferimento del tuo account?
 
 Invia un ticket di supporto Adobe Commerce se si verifica una delle seguenti situazioni:
-* Il trasferimento della licenza comporta un nuovo contratto o una modifica all&#39;organizzazione, ad esempio una ristrutturazione, una riorganizzazione, una fusione o un&#39;acquisizione. Per maggiori informazioni, vedere [Trasferimento della licenza a causa della ristrutturazione](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25234).
+* Il trasferimento della licenza comporta un nuovo contratto o una modifica all&#39;organizzazione, ad esempio una ristrutturazione, una riorganizzazione, una fusione o un&#39;acquisizione. Per maggiori informazioni, vedere [Trasferimento della licenza a causa della ristrutturazione](https://experienceleague.adobe.com/it/docs/experience-cloud-kcs/kbarticles/ka-25234).
 * Nessuno dei tipi di trasferimento indicati sopra corrisponde alla tua situazione.
 * Non è possibile accedere all’indirizzo e-mail del proprietario corrente e il team IT non può impostare l’inoltro e-mail.
 
-Nella [richiesta di supporto](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) spiega perché il trasferimento non rientra nei tipi di trasferimento standard. Includi tutti i dettagli del contratto disponibili, insieme a MAGEID, Adobe ID e all’indirizzo e-mail associato per i proprietari attuali e nuovi, se noti.
+Nella [richiesta di supporto](https://experienceleague.adobe.com/it/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case) spiega perché il trasferimento non rientra nei tipi di trasferimento standard. Includi tutti i dettagli del contratto disponibili, insieme a MAGEID, Adobe ID e all’indirizzo e-mail associato per i proprietari attuali e nuovi, se noti.
 
 ## Passaggi finali
 
 Completa questi passaggi dopo aver completato il processo [Nuovo Adobe ID e modifica e-mail](#new-adobe-id-and-email-change), [Solo modifica e-mail](#email-change) o [Cambio account Adobe ID](#adobe-id-account-switch).
 
-1. Come nuovo proprietario, [invia una richiesta di supporto](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case).
+1. Come nuovo proprietario, [invia una richiesta di supporto](https://experienceleague.adobe.com/it/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#support-case).
 
    Includi i seguenti dettagli:
 
