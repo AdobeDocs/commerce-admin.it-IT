@@ -1,7 +1,7 @@
 ---
-source-git-commit: c5e3739c5246f77fb7e601d31f0e20485911775d
+source-git-commit: c38e798aa6f2c49b715d3a442827292ce7f73590
 workflow-type: tm+mt
-source-wordcount: '463'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
@@ -28,7 +28,7 @@ Qualsiasi attributo di prodotto filtrabile può essere utilizzato come facet. Fa
    - Nell&#39;elenco *Attributi facet*, scegliere l&#39;attributo prodotto che si desidera utilizzare come facet e fare clic su **Aggiungi**.
    - Per trovare un attributo di prodotto specifico, immettere i primi caratteri del nome dell&#39;attributo nella casella *Cerca*. Quindi fare clic su **Aggiungi**.
 
-   Il facet viene aggiunto nella parte inferiore dell&#39;elenco *Facet dinamici* e il pulsante *Pubblica modifiche* diventa disponibile.
+   Il facet viene aggiunto alla fine dell&#39;elenco *Facet dinamici*.
 
 1. Se non è possibile trovare il facet che si desidera aggiungere, utilizzare l&#39;[API metadati](https://developer.adobe.com/commerce/services/reference/rest/#tag/Metadata){target="_blank"} per impostare il parametro `filterable`:
 
@@ -71,12 +71,8 @@ Il pin cambia colore quando si fa clic e viene utilizzato per spostare il facet 
 1. Trova il facet nell&#39;elenco e fai clic sul selettore aggiuntivo (![Altro selettore](/help/assets/ccdm-shared/recommendations/btn-more.png)).
 1. Fare clic su **Elimina**.
 1. Quando viene richiesto di confermare, fare clic su **Elimina facet**.
-Il facet viene rimosso dalla vetrina dopo la pubblicazione delle modifiche.
 
-## Pubblica modifiche
-
-1. Per aggiornare la vetrina con le tue modifiche, fai clic su **[!UICONTROL Publish]**.
-1. Attendi circa 15 minuti prima che gli aggiornamenti vengano visualizzati nel tuo store.
+   Il facet eliminato scompare immediatamente dalla vetrina.
 
 ## Informazioni aggiuntive
 
