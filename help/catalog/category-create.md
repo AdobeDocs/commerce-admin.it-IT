@@ -34,13 +34,11 @@ topic_v2:
     internal-label: Optimization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b9626700040bdf9de5aa9a987dec28a08243a9e1
+source-git-commit: f9328d84176d537c56109420039f13ef196f869f
 workflow-type: tm+mt
-source-wordcount: 1165
+source-wordcount: '1278'
 ht-degree: 0%
-
 ---
-
 # Creare categorie
 
 La struttura delle categorie del catalogo è simile a una struttura capovolta, con la directory principale in alto. Ogni sezione della struttura può essere espansa e compressa. Qualsiasi categoria disabilitata o nascosta è disabilitata. Le categorie al primo livello (sotto la [radice](category-root.md)) vengono in genere visualizzate come opzioni nel [menu principale](navigation-top.md). Puoi creare tutte le sottocategorie aggiuntive necessarie, in base alla profondità massima del menu impostata nella configurazione. Le categorie possono essere trascinate e rilasciate in altre posizioni nella struttura. Il numero ID categoria viene visualizzato tra parentesi dopo il nome della categoria nella parte superiore della pagina.
@@ -55,7 +53,7 @@ Utilizza queste best practice per pianificare e creare categorie.
 
 ### Struttura delle categorie
 
-La struttura delle categorie nel menu principale può influire sulla customer experience e sulle prestazioni. Come best practice, è consigliabile identificare una categoria superiore generale ed evitare di avere altre categorie con lo stesso nome. Ad esempio, anziché avere più categorie per &quot;Bambini&quot; organizzate in reparti diversi, ad esempio `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`. Per rendere più efficiente la categoria padre principale `Kids`, è possibile creare le sottocategorie necessarie di seguito. Assicurati di essere coerente con la struttura delle categorie e utilizza lo stesso approccio per tutti i tipi di prodotto nel catalogo.
+La struttura delle categorie nel menu principale può influire sulla customer experience e sulle prestazioni. Come best practice, identifica una categoria superiore generale ed evita di avere altre categorie con lo stesso nome. Ad esempio, anziché avere più categorie per &quot;Bambini&quot; organizzate in reparti diversi, ad esempio `Clothing/Kids`, `Shoes/Kids`, `Accessories/Kids`. Per rendere più efficiente la categoria padre principale `Kids`, è possibile creare le sottocategorie necessarie di seguito. Assicurati di essere coerente con la struttura delle categorie e utilizza lo stesso approccio per tutti i tipi di prodotto nel catalogo.
 
 ### Regole aziendali e automazione
 
@@ -83,7 +81,7 @@ Definisci anche le parole chiave e gli attributi associati, ad esempio:
 
 1. Nella barra laterale _Admin_, passa a **[!UICONTROL Catalog]** > **[!UICONTROL Categories]**.
 
-1. Impostare **[!UICONTROL Store View]** per determinare dove sarà disponibile la nuova categoria.
+1. Per determinare la disponibilità della nuova categoria, impostare **[!UICONTROL Store View]**.
 
 1. Nell&#39;albero delle categorie selezionare la categoria padre della nuova categoria.
 
@@ -149,7 +147,7 @@ Definisci anche le parole chiave e gli attributi associati, ad esempio:
 
 1. Per le opzioni **[!UICONTROL Available Product Listing Sort By]**, selezionare uno o più valori disponibili per consentire ai clienti di ordinare l&#39;elenco. Questa impostazione non è applicabile al [!DNL Live Search] [widget pagina elenco prodotti](https://experienceleague.adobe.com/it/docs/commerce/live-search/live-search-storefront/plp-styling).
 
-   Per impostazione predefinita, sono inclusi tutti i valori disponibili. Deselezionare la casella di controllo **[!UICONTROL Use All]** per modificare le selezioni. Ad esempio, i valori possono includere:
+   Per impostazione predefinita, sono inclusi tutti i valori disponibili. Per modificare le selezioni, deselezionare la casella di controllo **[!UICONTROL Use All]**. Ad esempio, i valori possono includere:
 
    - `Position`
    - `Product Name`
@@ -219,7 +217,26 @@ Definisci anche le parole chiave e gli attributi associati, ad esempio:
 
    ![Autorizzazioni categoria](./assets/category-create-permissions.png){width="600" zoomable="yes"}
 
-## Passaggio 8: completare le impostazioni di progettazione
+## Passaggio 8: assegnare valori di attributi personalizzati
+
+>[!NOTE]
+>
+>Questa funzionalità è disponibile per **Adobe Commerce su cloud o locale** integrato con Adobe Commerce Optimizer tramite [[!DNL Adobe Commerce Optimizer Connector]](https://experienceleague.adobe.com/it/docs/commerce/aco-optimizer-connector/overview).
+
+Gli attributi di categoria sono campi che descrivono le categorie nel catalogo. Ad esempio, una categoria potrebbe avere un sottotitolo o un riepilogo. Gli attributi disponibili quando si configura una categoria sono determinati dalla configurazione della vista archivio.
+Per ulteriori informazioni sulla creazione e la gestione di questi attributi, vedere [Attributi categoria](categories-attributes.md).
+
+1. Espandere ![Il selettore di espansione](../assets/icon-display-expand.png) nella sezione **[!UICONTROL Custom Attributes]**.
+
+1. Immettere o selezionare un valore per ciascun attributo:
+
+   - Immettere il testo in [!UICONTROL Text Field] o [!UICONTROL Text Area].
+   - Select `Yes` o `No` per un attributo [!UICONTROL Yes/No].
+   - Immettere o selezionare una data per un attributo [!UICONTROL Date].
+
+1. Fare clic su **[!UICONTROL Save]**.
+
+## Passaggio 9: completare le impostazioni di progettazione
 
 1. Espandere ![Il selettore di espansione](../assets/icon-display-expand.png) nella sezione **[!UICONTROL Design]**.
 
