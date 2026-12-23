@@ -29,9 +29,9 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: acc7571574eb9c7e96911266897350a77913488e
+source-git-commit: 6a973605e6ddafea6237509e28d0b42b699d3355
 workflow-type: tm+mt
-source-wordcount: '249'
+source-wordcount: '288'
 ht-degree: 3%
 ---
 # [!UICONTROL Customers] > [!UICONTROL Wish List]
@@ -52,6 +52,7 @@ ht-degree: 3%
 |--- |--- |--- |
 | [!UICONTROL Enabled] | Visualizzazione store | Attiva il modulo lista dei desideri per il tuo negozio. Opzioni: `Yes` / `No` |
 | [!UICONTROL Show in Sidebar] | Visualizzazione store | Specifica la visibilità degli elenchi di desideri nella barra laterale. <br/>Opzioni: `Yes` / `No` |
+| [!UICONTROL Allow Out-of-Stock Products in Wish Lists] | Sito Web | ![Adobe Commerce](../../assets/adobe-logo.svg) (solo Adobe Commerce as a Cloud Service) determina se gli acquirenti possono aggiungere prodotti esauriti agli elenchi dei desideri. Questa impostazione influisce solo sul comportamento della lista dei desideri. Non modifica la visibilità del catalogo o la vendita dei prodotti. Opzioni: `Yes` / `No` |
 | [!UICONTROL Enable Multiple Wish Lists] | Visualizzazione store | ![Adobe Commerce](../../assets/adobe-logo.svg) (solo Adobe Commerce) Se impostato su `Yes`, consente ai clienti di creare e gestire più elenchi di desideri. Opzioni: `Yes` / `No` |
 | [!UICONTROL Number of Multiple Wish Lists] | Visualizzazione store | ![Adobe Commerce](../../assets/adobe-logo.svg) (solo Adobe Commerce) Se sono abilitati più elenchi di desideri, determina il numero massimo di elenchi di desideri che i clienti possono avere associati al proprio account. |
 
